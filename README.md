@@ -4,7 +4,7 @@
 
 ## Play Online
 
-**[Play Geometry Dash SubZero](https://geometry-dash-subzero-webport.pages.dev)**
+**[Play Geometry Dash SubZero](https://gd-subzero-webport.pages.dev)**
 
 The hosted version is deployed from this repository using Cloudflare Pages.
 
